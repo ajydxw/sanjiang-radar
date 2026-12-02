@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:20:38.903Z",
+  "generatedAt": "2026-12-02T09:20:54.553Z",
   "items": [
     {
       "id": "competition-2baab14146eec3e3",
@@ -298,34 +298,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-02T01:20:13.640Z"
-    },
-    {
-      "id": "competition-tianchi-532515",
-      "title": "OpenLET 具身智能挑战赛",
-      "category": "竞赛",
-      "activityType": "工程开发赛",
-      "summary": "OpenLET 具身智能挑战赛面向高校实验室、企业研发团队与个人开发者，赛事按赛季组织，围绕真实工业任务开放数据、工具与评测支持。参赛队伍可在赛季内持续提交、改进方案，参与月度揭榜与季度评选。首阶段安排冬季仿真赛、春季仿真与真机赛，优秀队伍可争取全球总决赛参赛资格。",
-      "source": "阿里云天池",
-      "sourceType": "competition",
-      "sourcePortal": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
-      "publishedAt": "",
-      "registrationStart": "2026-09-23T00:00:00+08:00",
-      "registrationDeadline": "2026-12-31T23:59:59+08:00",
-      "eventStart": "2026-09-23T00:00:00+08:00",
-      "eventEnd": "2026-12-31T23:59:59+08:00",
-      "registrationNote": "作品发布或交卷时间请查看官方赛程。",
-      "registrationMethod": "打开天池官方赛题页，选择报名并查看组队、提交和实名认证要求。",
-      "freshmanAllowed": "allowed",
-      "eligibilityEvidence": "赛事面向全社会开放，包括高校学生及科研机构研究人员、企业研发团队、个人开发者、开源社区贡献者和创业团队。",
-      "colleges": [],
-      "rewardNote": "奖项与费用按官方规则执行，三江学分、积分认定待核验。",
-      "importance": "normal",
-      "verification": "竞赛官方原文",
-      "demo": false,
-      "detailRead": true,
-      "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-02T01:20:13.640Z"
+      "fetchedAt": "2026-12-02T09:20:21.173Z"
     },
     {
       "id": "competition-tianchi-532537",
@@ -352,14 +325,14 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-02T01:20:13.640Z"
+      "fetchedAt": "2026-12-02T09:20:21.173Z"
     },
     {
       "id": "competition-tianchi-532538",
       "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
       "category": "竞赛",
       "activityType": "AI大模型赛",
-      "summary": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，参赛团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、门、窗与幕墙、楼梯、栏杆八类构件。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
+      "summary": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、门、窗与幕墙、楼梯、栏杆八类构件。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
       "source": "阿里云天池",
       "sourceType": "competition",
       "sourcePortal": "https://tianchi.aliyun.com/competition/entrance/532538/introduction",
@@ -379,7 +352,34 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-02T01:20:13.640Z"
+      "fetchedAt": "2026-12-02T09:20:21.173Z"
+    },
+    {
+      "id": "competition-tianchi-532515",
+      "title": "OpenLET 具身智能挑战赛",
+      "category": "竞赛",
+      "activityType": "工程开发赛",
+      "summary": "OpenLET 具身智能挑战赛面向高校实验室、企业研发团队与个人开发者，赛事按赛季组织，围绕真实工业任务开放数据、工具与评测支持。参赛队伍可在赛季内持续提交、改进方案，参与月度揭榜与季度评选。首阶段安排冬季仿真赛、春季仿真与真机赛，优秀队伍可争取全球总决赛参赛资格。",
+      "source": "阿里云天池",
+      "sourceType": "competition",
+      "sourcePortal": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
+      "publishedAt": "",
+      "registrationStart": "2026-09-23T00:00:00+08:00",
+      "registrationDeadline": "2026-12-31T23:59:59+08:00",
+      "eventStart": "2026-09-23T00:00:00+08:00",
+      "eventEnd": "2026-12-31T23:59:59+08:00",
+      "registrationNote": "作品发布或交卷时间请查看官方赛程。",
+      "registrationMethod": "打开天池官方赛题页，选择报名并查看组队、提交和实名认证要求。",
+      "freshmanAllowed": "allowed",
+      "eligibilityEvidence": "赛事面向全社会开放，包括高校学生及科研机构研究人员、企业研发团队、个人开发者、开源社区贡献者和创业团队。",
+      "colleges": [],
+      "rewardNote": "奖项与费用按官方规则执行，三江学分、积分认定待核验。",
+      "importance": "normal",
+      "verification": "竞赛官方原文",
+      "demo": false,
+      "detailRead": true,
+      "firstSeenAt": "2026-11-21T02:04:38.124Z",
+      "fetchedAt": "2026-12-02T09:20:21.173Z"
     },
     {
       "id": "competition-modelscope-394",
@@ -444,7 +444,7 @@
         }
       ],
       "firstSeenAt": "2026-11-21T02:31:22.486Z",
-      "fetchedAt": "2026-12-02T01:20:28.324Z"
+      "fetchedAt": "2026-12-02T09:20:40.507Z"
     },
     {
       "id": "competition-aidaxue-cyber-maker-2026",
@@ -468,7 +468,7 @@
       "registrationMethod": "在讯飞 AI 大学堂活动页报名，使用 AStudio 客户端创作并发布作品。",
       "registrationNote": "官网时间轴列创作展示至 12 月 15 日，之后进入评审。FAQ 列活动报名与交作品开放至 12月31日。用于评审的最终提交时间请核对官方页。",
       "firstSeenAt": "2026-11-21T02:31:28.748Z",
-      "fetchedAt": "2026-12-02T01:20:38.903Z"
+      "fetchedAt": "2026-12-02T09:20:54.553Z"
     }
   ],
   "sources": [
@@ -549,10 +549,10 @@
       "name": "阿里云天池",
       "url": "https://tianchi.aliyun.com/competition/",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-02T01:20:08.531Z",
+      "lastAttemptAt": "2026-12-02T09:20:14.464Z",
       "state": "ok",
       "count": 4,
-      "lastSuccessAt": "2026-12-02T01:20:13.640Z",
+      "lastSuccessAt": "2026-12-02T09:20:21.173Z",
       "error": null
     },
     {
@@ -561,10 +561,10 @@
       "url": "https://modelscope.cn/events",
       "note": "检查赛事首页和已收录的在报项目，读取官方参赛规则。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-02T01:20:13.640Z",
+      "lastAttemptAt": "2026-12-02T09:20:21.174Z",
       "state": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-02T01:20:28.324Z",
+      "lastSuccessAt": "2026-12-02T09:20:40.507Z",
       "error": null
     },
     {
@@ -573,10 +573,10 @@
       "url": "https://www.aidaxue.com/activity/cyber-maker",
       "note": "定时核对校园 AI 微应用挑战赛的官方活动页。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-02T01:20:28.324Z",
+      "lastAttemptAt": "2026-12-02T09:20:40.507Z",
       "state": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-02T01:20:38.903Z",
+      "lastSuccessAt": "2026-12-02T09:20:54.553Z",
       "error": null
     }
   ]
