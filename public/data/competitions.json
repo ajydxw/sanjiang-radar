@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:20:54.553Z",
+  "generatedAt": "2026-12-03T09:21:08.997Z",
   "items": [
     {
       "id": "competition-2baab14146eec3e3",
@@ -298,7 +298,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-02T09:20:21.173Z"
+      "fetchedAt": "2026-12-03T09:20:38.722Z"
     },
     {
       "id": "competition-tianchi-532537",
@@ -325,7 +325,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-02T09:20:21.173Z"
+      "fetchedAt": "2026-12-03T09:20:38.722Z"
     },
     {
       "id": "competition-tianchi-532538",
@@ -352,7 +352,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-02T09:20:21.173Z"
+      "fetchedAt": "2026-12-03T09:20:38.722Z"
     },
     {
       "id": "competition-tianchi-532515",
@@ -379,7 +379,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-02T09:20:21.173Z"
+      "fetchedAt": "2026-12-03T09:20:38.722Z"
     },
     {
       "id": "competition-modelscope-394",
@@ -444,7 +444,7 @@
         }
       ],
       "firstSeenAt": "2026-11-21T02:31:22.486Z",
-      "fetchedAt": "2026-12-02T09:20:40.507Z"
+      "fetchedAt": "2026-12-03T09:20:57.289Z"
     },
     {
       "id": "competition-aidaxue-cyber-maker-2026",
@@ -549,10 +549,10 @@
       "name": "阿里云天池",
       "url": "https://tianchi.aliyun.com/competition/",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-02T09:20:14.464Z",
+      "lastAttemptAt": "2026-12-03T09:20:28.450Z",
       "state": "ok",
       "count": 4,
-      "lastSuccessAt": "2026-12-02T09:20:21.173Z",
+      "lastSuccessAt": "2026-12-03T09:20:38.722Z",
       "error": null
     },
     {
@@ -561,23 +561,23 @@
       "url": "https://modelscope.cn/events",
       "note": "检查赛事首页和已收录的在报项目，读取官方参赛规则。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-02T09:20:21.174Z",
+      "lastAttemptAt": "2026-12-03T09:20:38.729Z",
       "state": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-02T09:20:40.507Z",
+      "lastSuccessAt": "2026-12-03T09:20:57.289Z",
       "error": null
     },
     {
       "id": "competition-aidaxue",
       "name": "讯飞 AI 大学堂",
       "url": "https://www.aidaxue.com/activity/cyber-maker",
-      "note": "定时核对校园 AI 微应用挑战赛的官方活动页。",
+      "note": "本次读取失败，保留上次快照。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-02T09:20:40.507Z",
-      "state": "ok",
+      "lastAttemptAt": "2026-12-03T09:20:57.289Z",
+      "state": "failed",
       "count": 1,
       "lastSuccessAt": "2026-12-02T09:20:54.553Z",
-      "error": null
+      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.aidaxue.com/activity/cyber-maker\nCall log:\n\u001b[2m  - navigating to \"https://www.aidaxue.com/activity/cyber-maker\", waiting until \"domcontentloaded\"\u001b[22m\n"
     }
   ]
 }
