@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:20:54.004Z",
+  "generatedAt": "2026-12-05T09:20:51.722Z",
   "items": [
     {
       "id": "competition-2baab14146eec3e3",
@@ -298,7 +298,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-05T01:20:20.568Z"
+      "fetchedAt": "2026-12-05T09:20:15.803Z"
     },
     {
       "id": "competition-tianchi-532537",
@@ -325,7 +325,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-05T01:20:20.568Z"
+      "fetchedAt": "2026-12-05T09:20:15.803Z"
     },
     {
       "id": "competition-tianchi-532538",
@@ -352,7 +352,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-05T01:20:20.568Z"
+      "fetchedAt": "2026-12-05T09:20:15.803Z"
     },
     {
       "id": "competition-tianchi-532515",
@@ -379,7 +379,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-05T01:20:20.568Z"
+      "fetchedAt": "2026-12-05T09:20:15.803Z"
     },
     {
       "id": "competition-modelscope-394",
@@ -469,7 +469,7 @@
       "registrationMethod": "在讯飞 AI 大学堂活动页报名，使用 AStudio 客户端创作并发布作品。",
       "registrationNote": "官网时间轴列创作展示至 12 月 15 日，之后进入评审。FAQ 列活动报名与交作品开放至 12月31日。用于评审的最终提交时间请核对官方页。",
       "firstSeenAt": "2026-11-21T02:31:28.748Z",
-      "fetchedAt": "2026-12-05T01:20:54.004Z"
+      "fetchedAt": "2026-12-05T09:20:51.722Z"
     }
   ],
   "sources": [
@@ -550,10 +550,10 @@
       "name": "阿里云天池",
       "url": "https://tianchi.aliyun.com/competition/",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-05T01:20:15.306Z",
+      "lastAttemptAt": "2026-12-05T09:20:11.034Z",
       "state": "ok",
       "count": 4,
-      "lastSuccessAt": "2026-12-05T01:20:20.568Z",
+      "lastSuccessAt": "2026-12-05T09:20:15.803Z",
       "error": null
     },
     {
@@ -562,10 +562,10 @@
       "url": "https://modelscope.cn/events",
       "note": "检查赛事首页和已收录的在报项目，读取官方参赛规则。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-05T01:20:20.568Z",
+      "lastAttemptAt": "2026-12-05T09:20:15.803Z",
       "state": "ok",
       "count": 0,
-      "lastSuccessAt": "2026-12-05T01:20:32.796Z",
+      "lastSuccessAt": "2026-12-05T09:20:34.381Z",
       "error": null
     },
     {
@@ -574,10 +574,10 @@
       "url": "https://www.aidaxue.com/activity/cyber-maker",
       "note": "定时核对校园 AI 微应用挑战赛的官方活动页。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-05T01:20:32.796Z",
+      "lastAttemptAt": "2026-12-05T09:20:34.381Z",
       "state": "ok",
       "count": 1,
-      "lastSuccessAt": "2026-12-05T01:20:54.004Z",
+      "lastSuccessAt": "2026-12-05T09:20:51.722Z",
       "error": null
     }
   ]
