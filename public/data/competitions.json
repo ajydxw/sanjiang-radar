@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T01:20:18.071Z",
+  "generatedAt": "2026-12-30T12:18:20.699Z",
   "items": [
     {
       "id": "competition-2baab14146eec3e3",
@@ -551,23 +551,24 @@
       "name": "阿里云天池",
       "url": "https://tianchi.aliyun.com/competition/",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-30T01:20:06.209Z",
-      "state": "ok",
-      "count": 4,
+      "lastAttemptAt": "2026-12-30T12:17:50.360Z",
+      "state": "failed",
+      "count": 6,
       "lastSuccessAt": "2026-12-30T01:20:09.038Z",
-      "error": null
+      "error": "fetch failed",
+      "note": "本次读取失败，保留上次快照。"
     },
     {
       "id": "competition-modelscope",
       "name": "魔搭社区",
       "url": "https://modelscope.cn/events",
-      "note": "检查赛事首页和已收录的在报项目，读取官方参赛规则。",
+      "note": "本次读取失败，保留上次快照。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-30T01:20:09.039Z",
-      "state": "ok",
-      "count": 0,
+      "lastAttemptAt": "2026-12-30T12:18:01.088Z",
+      "state": "failed",
+      "count": 2,
       "lastSuccessAt": "2026-12-30T01:20:14.678Z",
-      "error": null
+      "error": "fetch failed"
     },
     {
       "id": "competition-aidaxue",
@@ -575,10 +576,10 @@
       "url": "https://www.aidaxue.com/activity/cyber-maker",
       "note": "定时核对校园 AI 微应用挑战赛的官方活动页。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-30T01:20:14.678Z",
+      "lastAttemptAt": "2026-12-30T12:18:11.792Z",
       "state": "ok",
       "count": 0,
-      "lastSuccessAt": "2026-12-30T01:20:18.071Z",
+      "lastSuccessAt": "2026-12-30T12:18:20.699Z",
       "error": null
     }
   ]
