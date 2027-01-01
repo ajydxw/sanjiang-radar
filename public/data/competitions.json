@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T09:20:17.677Z",
+  "generatedAt": "2027-01-01T01:20:17.601Z",
   "items": [
     {
       "id": "competition-2baab14146eec3e3",
@@ -274,6 +274,34 @@
       "sourceAvailable": false
     },
     {
+      "id": "competition-tianchi-532510",
+      "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
+      "category": "竞赛",
+      "activityType": "AI大模型赛",
+      "summary": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取 题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取 或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
+      "source": "阿里云天池",
+      "sourceType": "competition",
+      "sourcePortal": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
+      "publishedAt": "",
+      "registrationStart": "2026-10-01T00:00:00+08:00",
+      "registrationDeadline": "2026-12-31T23:59:59+08:00",
+      "eventStart": "2026-08-07T00:00:00+08:00",
+      "eventEnd": "2026-12-31T23:59:59+08:00",
+      "registrationNote": "作品发布或交卷时间请查看官方赛程。",
+      "registrationMethod": "打开天池官方赛题页，选择报名并查看组队、提交和实名认证要求。",
+      "freshmanAllowed": "unknown",
+      "eligibilityEvidence": null,
+      "colleges": [],
+      "rewardNote": "奖项与费用按官方规则执行，三江学分、积分认定待核验。",
+      "importance": "normal",
+      "verification": "竞赛官方原文",
+      "demo": false,
+      "detailRead": true,
+      "firstSeenAt": "2026-11-21T02:04:38.124Z",
+      "fetchedAt": "2026-12-31T09:20:10.790Z",
+      "sourceAvailable": false
+    },
+    {
       "id": "competition-tianchi-532537",
       "title": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
       "category": "竞赛",
@@ -298,7 +326,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-31T09:20:10.790Z"
+      "fetchedAt": "2027-01-01T01:20:09.084Z"
     },
     {
       "id": "competition-tianchi-532538",
@@ -325,34 +353,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2026-12-31T09:20:10.790Z"
-    },
-    {
-      "id": "competition-tianchi-532510",
-      "title": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
-      "category": "竞赛",
-      "activityType": "AI大模型赛",
-      "summary": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取 题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取 或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
-      "source": "阿里云天池",
-      "sourceType": "competition",
-      "sourcePortal": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
-      "publishedAt": "",
-      "registrationStart": "2026-10-01T00:00:00+08:00",
-      "registrationDeadline": "2026-12-31T23:59:59+08:00",
-      "eventStart": "2026-08-07T00:00:00+08:00",
-      "eventEnd": "2026-12-31T23:59:59+08:00",
-      "registrationNote": "作品发布或交卷时间请查看官方赛程。",
-      "registrationMethod": "打开天池官方赛题页，选择报名并查看组队、提交和实名认证要求。",
-      "freshmanAllowed": "unknown",
-      "eligibilityEvidence": null,
-      "colleges": [],
-      "rewardNote": "奖项与费用按官方规则执行，三江学分、积分认定待核验。",
-      "importance": "normal",
-      "verification": "竞赛官方原文",
-      "demo": false,
-      "detailRead": true,
-      "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-31T09:20:10.790Z"
+      "fetchedAt": "2027-01-01T01:20:09.084Z"
     },
     {
       "id": "competition-tianchi-532515",
@@ -379,7 +380,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2026-12-31T09:20:10.790Z"
+      "fetchedAt": "2027-01-01T01:20:09.084Z"
     },
     {
       "id": "competition-modelscope-394",
@@ -551,10 +552,10 @@
       "name": "阿里云天池",
       "url": "https://tianchi.aliyun.com/competition/",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-31T09:20:06.951Z",
+      "lastAttemptAt": "2027-01-01T01:20:06.674Z",
       "state": "ok",
-      "count": 4,
-      "lastSuccessAt": "2026-12-31T09:20:10.790Z",
+      "count": 3,
+      "lastSuccessAt": "2027-01-01T01:20:09.084Z",
       "error": null
     },
     {
@@ -563,7 +564,7 @@
       "url": "https://modelscope.cn/events",
       "note": "本次读取失败，保留上次快照。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-31T09:20:10.790Z",
+      "lastAttemptAt": "2027-01-01T01:20:09.084Z",
       "state": "failed",
       "count": 2,
       "lastSuccessAt": "2026-12-30T01:20:14.678Z",
@@ -575,10 +576,10 @@
       "url": "https://www.aidaxue.com/activity/cyber-maker",
       "note": "定时核对校园 AI 微应用挑战赛的官方活动页。",
       "sourceType": "competition",
-      "lastAttemptAt": "2026-12-31T09:20:15.929Z",
+      "lastAttemptAt": "2027-01-01T01:20:14.281Z",
       "state": "ok",
       "count": 0,
-      "lastSuccessAt": "2026-12-31T09:20:17.677Z",
+      "lastSuccessAt": "2027-01-01T01:20:17.601Z",
       "error": null
     }
   ]
