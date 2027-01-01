@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:20:17.601Z",
+  "generatedAt": "2027-01-01T09:20:15.425Z",
   "items": [
     {
       "id": "competition-2baab14146eec3e3",
@@ -326,7 +326,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2027-01-01T01:20:09.084Z"
+      "fetchedAt": "2027-01-01T09:20:08.476Z"
     },
     {
       "id": "competition-tianchi-532538",
@@ -353,7 +353,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-30T09:20:18.141Z",
-      "fetchedAt": "2027-01-01T01:20:09.084Z"
+      "fetchedAt": "2027-01-01T09:20:08.476Z"
     },
     {
       "id": "competition-tianchi-532515",
@@ -380,7 +380,7 @@
       "demo": false,
       "detailRead": true,
       "firstSeenAt": "2026-11-21T02:04:38.124Z",
-      "fetchedAt": "2027-01-01T01:20:09.084Z"
+      "fetchedAt": "2027-01-01T09:20:08.476Z"
     },
     {
       "id": "competition-modelscope-394",
@@ -552,10 +552,10 @@
       "name": "阿里云天池",
       "url": "https://tianchi.aliyun.com/competition/",
       "sourceType": "competition",
-      "lastAttemptAt": "2027-01-01T01:20:06.674Z",
+      "lastAttemptAt": "2027-01-01T09:20:05.639Z",
       "state": "ok",
       "count": 3,
-      "lastSuccessAt": "2027-01-01T01:20:09.084Z",
+      "lastSuccessAt": "2027-01-01T09:20:08.476Z",
       "error": null
     },
     {
@@ -564,7 +564,7 @@
       "url": "https://modelscope.cn/events",
       "note": "本次读取失败，保留上次快照。",
       "sourceType": "competition",
-      "lastAttemptAt": "2027-01-01T01:20:09.084Z",
+      "lastAttemptAt": "2027-01-01T09:20:08.476Z",
       "state": "failed",
       "count": 2,
       "lastSuccessAt": "2026-12-30T01:20:14.678Z",
@@ -576,10 +576,10 @@
       "url": "https://www.aidaxue.com/activity/cyber-maker",
       "note": "定时核对校园 AI 微应用挑战赛的官方活动页。",
       "sourceType": "competition",
-      "lastAttemptAt": "2027-01-01T01:20:14.281Z",
+      "lastAttemptAt": "2027-01-01T09:20:13.632Z",
       "state": "ok",
       "count": 0,
-      "lastSuccessAt": "2027-01-01T01:20:17.601Z",
+      "lastSuccessAt": "2027-01-01T09:20:15.425Z",
       "error": null
     }
   ]
